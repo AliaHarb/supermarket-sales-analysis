@@ -71,7 +71,7 @@ The dashboard incorporates interactive Power BI capabilities:
 
 ### Interactive Features
 
-![Interactive Features](Branch Tooltip.png)
+![Interactive Features](BranchTooltip.png)
 
 ## Project Structure
 
