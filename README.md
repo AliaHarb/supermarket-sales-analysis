@@ -62,23 +62,20 @@ The dashboard incorporates interactive Power BI capabilities:
 ## Report Screenshots
 
 ### Sales Analysis
-
-![Sales Analysis](Sales-analysis.png)
+![Sales Analysis](screenshots/Sales-analysis.png)
 
 ### Branch Details
-
-![Branch Details](Branch-details.png)
+![Branch Details](screenshots/Branch-details.png)
 
 ### Interactive Features
-
-![Interactive Features](Branch-Tooltip.png)
+![Interactive Features](screenshots/Branch-Tooltip.png)
 
 ## Project Structure
 
 ```text
 supermarket-sales-analysis/
 │
-├── Supermarket Sales Analysis.pbix
+├── Supermarket_Sales_Report.pbix
 ├── README.md
 │
 └── screenshots/
