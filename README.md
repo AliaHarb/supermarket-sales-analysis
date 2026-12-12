@@ -71,7 +71,7 @@ The dashboard incorporates interactive Power BI capabilities:
 
 ### Interactive Features
 
-![Interactive Features](BranchTooltip.png)
+![Interactive Features](Branch-Tooltip.png)
 
 ## Project Structure
 
@@ -84,7 +84,7 @@ supermarket-sales-analysis/
 └── screenshots/
     ├── Sales-analysis.png
     ├── Branch-details.png
-    └── Branch Tooltip.png
+    └── Branch-Tooltip.png
 ```
 
 ## Key Learning Outcomes
