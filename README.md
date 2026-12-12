@@ -61,21 +61,17 @@ The dashboard incorporates interactive Power BI capabilities:
 
 ## Report Screenshots
 
-### Dashboard Overview
-
-![Dashboard Overview](screenshots/dashboard-overview.png)
-
 ### Sales Analysis
 
-![Sales Analysis](screenshots/sales-analysis.png)
+![Sales Analysis](Sales-analysis.png)
 
 ### Branch Details
 
-![Branch Details](screenshots/branch-details.png)
+![Branch Details](Branch-details.png)
 
 ### Interactive Features
 
-![Interactive Features](screenshots/interactive-features.png)
+![Interactive Features](Branch Tooltip.png)
 
 ## Project Structure
 
